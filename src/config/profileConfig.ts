@@ -4,9 +4,9 @@ import type { ProfileConfig } from "../types/config";
 export const profileConfig: ProfileConfig = {
   avatar: "assets/images/me.jpg", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
   name: "Mclaine Rudyanto",
-  bio: "Self-sabotaging my responsibilities through nonsense like this. 我不知道该怎么办了。",
+  bio: "Polymath engineer and open source contributor larper. 我不知道该怎么办了。",
   typewriter: {
-    enable: true, // 启用个人简介打字机效果
+    enable: false, // 启用个人简介打字机效果
     speed: 80, // 打字速度（毫秒）
   },
   links: [

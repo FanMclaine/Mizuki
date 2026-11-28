@@ -3,7 +3,16 @@ title: Fool's Mate TryHackMe
 published: 2026-09-04
 description: "A technical cybersecurity CTF walkthrough covering Javascript analysis, browser DevTools, and a client-side vulnerability to capture the flag."
 image: "images/override.png"
-tags: [English, Capture-The-Flag, Cybersecurity, Web Security, TryHackMe]
+tags:
+  [
+    Capture-The-Flag,
+    Cybersecurity,
+    Web Security,
+    TryHackMe,
+    Nmap,
+    Gobuster,
+    Javascript,
+  ]
 category: "Writeups"
 draft: false
 lang: "en"

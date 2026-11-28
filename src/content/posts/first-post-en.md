@@ -3,7 +3,7 @@ title: My texts and why's of this website's existence
 published: 2026-08-23
 description: "Just a chill warm-up article/blog for this website"
 image: ""
-tags: [English, Laid-back]
+tags: [Laid-back, Blog, Astro.js]
 category: "Vibes"
 draft: false
 lang: "en"

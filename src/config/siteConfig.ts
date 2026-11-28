@@ -104,7 +104,7 @@ export const siteConfig: SiteConfig = {
   // 标签样式配置
   tagStyle: {
     // 是否使用新样式（悬停高亮样式）还是旧样式（外框常亮样式）
-    useNewStyle: false,
+    useNewStyle: true,
   },
 
   // 壁纸模式配置
@@ -162,7 +162,8 @@ export const siteConfig: SiteConfig = {
         "Chronically Online Nerd",
         "GNU/Linux Power User",
         "CTF Player // Cybersecurity Enthusiast",
-        "D1-Tier Larper",
+        "Touhou Non-Larper",
+        "Packet Chaser",
       ],
       typewriter: {
         enable: true, // 启用副标题打字机效果
@@ -225,7 +226,7 @@ export const siteConfig: SiteConfig = {
   // 图片优化配置
   imageOptimization: {
     formats: "webp", // 图片输出格式："avif"、"webp" 或 "both"（avif+webp，最优质量但构建更慢）
-    quality: 85, // 图片质量，推荐 70-85
+    quality: 70, // 图片质量，推荐 70-85
     noReferrerDomains: [
       // 需要添加 referrerpolicy="no-referrer" 的域名（支持通配符）
       "*.hdslb.com", // Bilibili CDN
